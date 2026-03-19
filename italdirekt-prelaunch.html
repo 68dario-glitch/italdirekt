@@ -1,83 +1,81 @@
-
 <!DOCTYPE html>
 <html lang="sv">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ItalDirekt | Importazione Diretta per Professionisti</title>
+    <title>ItalDirekt | Direktimport för Restauranger</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap');
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap');
         body { font-family: 'Inter', sans-serif; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-900">
+<body class="bg-slate-50 text-slate-900 leading-relaxed">
 
-    <header class="bg-white border-b sticky top-0 z-50">
-        <div class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-            <div class="text-2xl font-bold tracking-tighter text-blue-900">ITALDIREKT</div>
-            <span class="bg-blue-100 text-blue-800 text-xs font-semibold px-2.5 py-0.5 rounded">PRE-LAUNCH SVERIGE</span>
+    <header class="bg-white border-b py-6 px-6">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <div class="text-2xl font-black tracking-tighter text-blue-900">ITALDIREKT</div>
+            <div class="hidden md:block text-sm font-bold text-slate-500 uppercase tracking-widest">Sverige Partner Program</div>
         </div>
     </header>
 
-    <section class="py-16 px-6">
-        <div class="max-w-3xl mx-auto text-center">
-            <h1 class="text-4xl md:text-5xl font-extrabold mb-6 leading-tight">
-                Sänk dina inköpskostnader med minst 25% genom direktimport.
+    <main class="max-w-4xl mx-auto px-6 py-12 md:py-20">
+        <div class="text-center mb-16">
+            <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 mb-6 tracking-tight">
+                Sänk dina inköpskostnader med <span class="text-blue-600">minst 25%</span>.
             </h1>
-            <p class="text-xl text-slate-600 mb-8">
-                Vi söker de första 10 partner-restaurangerna i Sverige för ett exklusivt samarbete. Ingen mellanhand, bara italiensk kvalitet direkt till din dörr.
+            <p class="text-xl text-slate-600 max-w-2xl mx-auto mb-10">
+                Vi söker de första 10 partner-restaurangerna i Sverige för direktimport av italienska kvalitetsprodukter utan mellanhänder.
             </p>
-            <div class="inline-block bg-amber-50 border border-amber-200 p-4 rounded-lg">
-                <p class="text-amber-800 font-bold">
-                    ⚠️ Krav: Minsta ordervärde 30.000 kr åt gången.
+            
+            <div class="inline-flex items-center bg-red-50 border border-red-100 px-6 py-4 rounded-2xl">
+                <span class="text-red-600 text-2xl mr-4">⚠️</span>
+                <p class="text-red-900 font-bold text-left leading-tight">
+                    VIKTIGT: <span class="block text-sm font-normal">Endast för verksamheter med minsta order på 30.000 kr åt gången.</span>
                 </p>
             </div>
         </div>
-    </section>
 
-    <section class="pb-20 px-6">
-        <div class="max-w-xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-xl overflow-hidden">
-            <div class="bg-blue-900 p-6 text-white">
-                <h2 class="text-xl font-bold">Ansök om partnerskap</h2>
-                <p class="text-blue-100 text-sm">Vi gör en kontroll av Org.nr innan vi kontaktar dig.</p>
+        <div class="bg-white border border-slate-200 rounded-3xl shadow-2xl overflow-hidden max-w-xl mx-auto">
+            <div class="bg-slate-900 p-8 text-white">
+                <h2 class="text-2xl font-bold mb-2">Ansök om partnerskap</h2>
+                <p class="text-slate-400 text-sm">Vi granskar ditt Organisationsnummer innan vi tar kontakt.</p>
             </div>
-            
-            <form action="#" method="POST" class="p-8 space-y-4">
+
+            <form action="https://formspree.io/f/xvgzlowz" method="POST" class="p-8 space-y-5">
                 <div>
-                    <label class="block text-sm font-medium mb-1">Ditt namn *</label>
-                    <input type="text" name="name" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Restaurangens Namn</label>
+                    <input type="text" name="restaurant" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
                 </div>
                 <div>
-                    <label class="block text-sm font-medium mb-1">Restaurangens namn *</label>
-                    <input type="text" name="restaurant" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Organisationsnummer</label>
+                    <input type="text" name="orgnr" placeholder="XXXXXX-XXXX" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
                 </div>
-                <div>
-                    <label class="block text-sm font-medium mb-1">Organisationsnummer *</label>
-                    <input type="text" name="orgnr" placeholder="XXXXXX-XXXX" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
                     <div>
-                        <label class="block text-sm font-medium mb-1">E-post *</label>
-                        <input type="email" name="email" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Kontaktperson</label>
+                        <input type="text" name="name" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
                     </div>
                     <div>
-                        <label class="block text-sm font-medium mb-1">Telefonnummer *</label>
-                        <input type="tel" name="phone" required class="w-full p-3 border rounded-lg focus:ring-2 focus:ring-blue-500 outline-none">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">Telefonnummer</label>
+                        <input type="tel" name="phone" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
                     </div>
                 </div>
-                <button type="submit" class="w-full bg-blue-900 text-white font-bold py-4 rounded-lg hover:bg-blue-800 transition duration-200 mt-4">
-                    SKICKA ANSÖKAN
+                <div>
+                    <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-2">E-post</label>
+                    <input type="email" name="email" required class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl focus:ring-2 focus:ring-blue-500 outline-none transition">
+                </div>
+                
+                <button type="submit" class="w-full bg-blue-600 text-white font-black py-5 rounded-xl hover:bg-blue-700 transform hover:-translate-y-1 transition all shadow-lg uppercase tracking-widest">
+                    Skicka Ansökan
                 </button>
-                <p class="text-xs text-center text-slate-400 mt-4">
-                    Genom att skicka ansökan godkänner du att vi behandlar dina uppgifter för att kontakta dig gällande samarbete.
-                </p>
             </form>
         </div>
-    </section>
+    </main>
 
-    <footer class="bg-slate-900 text-slate-400 py-10 text-center text-sm">
-        <p>&copy; 2026 ITALDIREKT SVERIGE. All rights reserved.</p>
+    <footer class="py-12 text-center text-slate-400 text-xs border-t bg-white mt-12">
+        <p class="font-bold text-slate-900 mb-2 italic">ITALDIREKT</p>
+        <p>Direkt från Italien till proffs i Sverige.</p>
     </footer>
 
 </body>
